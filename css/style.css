@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+  background-color: rgb(35, 114, 39);
+  color: rgb(81, 154, 102);
+	font-family: "Lobster Two", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+	font-size: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+h1, h2, h3 {
+	font-family: "Lobster Two", sans-serif;
+  	font-weight: 700;
+  	font-style: normal;
+  color: rgb(255, 170, 0);
+}
+
+p {
+  color: rgb(255, 215, 134);
+  text-justify: center;
+  margin-bottom: 30px;
+}
